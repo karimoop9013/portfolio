@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>كريم عبدالكريم - معرض الأعمال</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #001f3f, #005792);
+      color: #fff;
+      direction: rtl;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 30px;
+    }
+
+    header {
+      margin-bottom: 40px;
+    }
+
+    .profile-img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 0 25px #00eaff;
+      margin-bottom: 20px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .profile-img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 35px #00eaff;
+    }
+
+    h1, h2, p, li {
+      transition: transform 0.3s ease, text-shadow 0.3s ease;
+    }
+
+    h1:hover, h2:hover, p:hover, li:hover {
+      transform: scale(1.02);
+      text-shadow: 0 0 10px #00eaff;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      margin: 10px 0;
+      color: #00eaff;
+    }
+
+    .tagline {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+      color: #ccefff;
+    }
+
+    .phone {
+      font-size: 1.1rem;
+      margin-top: 5px;
+      color: #aadfff;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #00eaff;
+      color: #000;
+      padding: 12px 25px;
+      text-decoration: none;
+      border-radius: 25px;
+      font-weight: bold;
+      margin-top: 15px;
+      box-shadow: 0 0 15px #00eaff;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #fff;
+      color: #005792;
+      transform: scale(1.05);
+    }
+
+    section {
+      margin-top: 50px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      line-height: 2;
+      font-size: 1.1rem;
+    }
+
+    .gallery {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+      margin-top: 25px;
+    }
+
+    .gallery img {
+      width: 300px;
+      border-radius: 15px;
+      box-shadow: 0 0 25px #00eaff;
+      transition: transform 0.4s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.07);
+    }
+
+    footer {
+      margin-top: 60px;
+      font-size: 0.9rem;
+      color: #aaddff;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="i.jpg.jpg" alt="صورة شخصية" class="profile-img" />
+      <h1>كريم عبدالكريم</h1>
+      <p class="tagline">مصمم | باحث | علاقات عامة</p>
+      <a href="https://linktr.ee/K1arim" class="btn" target="_blank">رابط حساباتي</a>
+      <p class="phone">📞 01201570413</p>
+    </header>
+
+    <section>
+      <h2>🛠 المهارات</h2>
+      <ul>
+        <li>تصميم الجرافيك (Photoshop - Canva)</li>
+        <li>تحرير العروض (PowerPoint - Word)</li>
+        <li>العلاقات العامة وتنظيم الفعاليات</li>
+        <li>القيادة والبحث العلمي (URI - SRT)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>🎨 أعمالي</h2>
+      <div class="gallery">
+        <img src="k.jpg.jpg" alt="إعلان مطعم السلطان" />
+        <img src="a.jpg.jpg" alt="بوستر البطيخ" />
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2025 كريم عبدالكريم - جميع الحقوق محفوظة</p>
+    </footer>
+  </div>
+</body>
+</html>
